@@ -1,0 +1,6 @@
+<h2>Products</h2>
+<div class="product-grid">
+  <div *ngFor="let p of products" class="product-card" (click)="goToProduct(p)">
+    {{ p }}
+  </div>
+</div>

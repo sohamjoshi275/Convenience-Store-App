@@ -1,0 +1,7 @@
+<div class="search-container">
+  <input #searchBox type="text" placeholder="Search items..." (input)="searchInput.next(searchBox.value)" />
+
+  <ul *ngIf="suggestions.length > 0">
+    <li *ngFor="let s of suggestions" (click)="onSelect(s)">{{ s }}</li>
+  </ul>
+</div>
